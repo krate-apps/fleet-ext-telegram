@@ -1,107 +1,107 @@
 {
-  "schema": 1,
+  "schema": 2,
   "extensionId": "org.fleet.telegram",
   "pages": [
     {
       "id": "notify",
-      "title": "Telegram",
+      "title": "pages.notify.title",
       "route": "/ext/org.fleet.telegram/notify"
     }
   ],
   "actions": [
     {
       "id": "test-message",
-      "label": "Send test message",
+      "label": "actions.test-message.label",
       "target": "global",
       "primary": true
     },
     {
       "id": "scan-now",
-      "label": "Scan now",
+      "label": "actions.scan-now.label",
       "target": "global"
     }
   ],
   "panels": [
     {
       "id": "telegram-settings",
-      "title": "Telegram",
+      "title": "panels.telegram-settings.title",
       "placement": "settings"
     }
   ],
   "forms": [
     {
       "id": "telegram-settings",
-      "title": "Telegram notifications",
+      "title": "forms.telegram-settings.title",
       "fields": [
         {
           "name": "enabled",
-          "label": "Enabled",
+          "label": "forms.telegram-settings.fields.enabled.label",
           "kind": "boolean",
-          "help": "Master switch for this worker."
+          "help": "forms.telegram-settings.fields.enabled.help"
         },
         {
           "name": "botToken",
-          "label": "Bot token (leave blank to keep)",
+          "label": "forms.telegram-settings.fields.botToken.label",
           "kind": "text"
         },
         {
           "name": "clearToken",
-          "label": "Clear stored token",
+          "label": "forms.telegram-settings.fields.clearToken.label",
           "kind": "boolean"
         },
         {
           "name": "chatId",
-          "label": "Chat ID",
+          "label": "forms.telegram-settings.fields.chatId.label",
           "kind": "text",
           "required": true
         },
         {
           "name": "notifyAdded",
-          "label": "Notify on addition",
+          "label": "forms.telegram-settings.fields.notifyAdded.label",
           "kind": "boolean"
         },
         {
           "name": "notifyFinished",
-          "label": "Notify on finish",
+          "label": "forms.telegram-settings.fields.notifyFinished.label",
           "kind": "boolean"
         },
         {
           "name": "notifyRemoved",
-          "label": "Notify on removal",
+          "label": "forms.telegram-settings.fields.notifyRemoved.label",
           "kind": "boolean"
         },
         {
           "name": "intervalSec",
-          "label": "Scan interval (seconds)",
+          "label": "forms.telegram-settings.fields.intervalSec.label",
           "kind": "number",
           "required": true,
-          "help": "How often the worker wakes up.",
-          "placeholder": "60",
+          "help": "forms.telegram-settings.fields.intervalSec.help",
+          "placeholder": "forms.telegram-settings.fields.intervalSec.placeholder",
           "advanced": true
         },
         {
           "name": "templateAdded",
-          "label": "Added template ({name} {hash} {size})",
+          "label": "forms.telegram-settings.fields.templateAdded.label",
           "kind": "text",
-          "placeholder": "{name} added ({size})",
+          "placeholder": "forms.telegram-settings.fields.templateAdded.placeholder",
           "advanced": true
         },
         {
           "name": "templateFinished",
-          "label": "Finished template",
+          "label": "forms.telegram-settings.fields.templateFinished.label",
           "kind": "text",
-          "placeholder": "{name} finished",
+          "placeholder": "forms.telegram-settings.fields.templateFinished.placeholder",
           "advanced": true
         },
         {
           "name": "templateRemoved",
-          "label": "Removed template",
+          "label": "forms.telegram-settings.fields.templateRemoved.label",
           "kind": "text",
-          "placeholder": "{name} removed",
+          "placeholder": "forms.telegram-settings.fields.templateRemoved.placeholder",
           "advanced": true
         }
       ],
-      "description": "Bot token + chat id first; templates and filters live under More options."
+      "description": "forms.telegram-settings.description"
     }
   ]
 }
